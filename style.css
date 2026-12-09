@@ -246,15 +246,15 @@ button:hover{
     gap: 50px;
     padding: 10px;
 }
-img{
-    width: 280px;
-    margin: 9px;
-    margin-top: 10px;
-    box-shadow: var(--card-shadow);
-    border: 2px solid black;
-    margin-bottom: 4%;
-    border-radius: 8%;
+img {
+    width: 100%;          /* Card ke andar bilkul barabar fit hogi, kabhi baahar nahi niklegi */
+    height: 180px;        /* Saari images ki height ek barabar rahegi */
+    object-fit: cover;    /* Tasveer pichkegi (stretch) nahi */
+    display: block;
+    border-radius: 12px;
+    margin-bottom: 12px;
 }
+
 
 .card-description{
     margin: 8px;
